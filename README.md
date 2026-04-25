@@ -1,1 +1,2 @@
-# FYP25096_scripts
+# FYP25096
+Source code and training configs for the fyp.
